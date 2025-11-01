@@ -1,0 +1,133 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.7);
+    padding: 20px 50px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-weight: 700;
+    font-size: 28px;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff6600;
+    transform: scale(1.1);
+}
+
+main {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.hero {
+    background-image: url('https://i.imgur.com/8QZ7yFQ.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    border-radius: 15px;
+    margin-bottom: 50px;
+}
+
+.hero-content h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn-discord {
+    padding: 15px 35px;
+    background: #7289da;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-discord:hover {
+    background: #5b6eae;
+    transform: translateY(-3px);
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 800px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.37);
+}
+
+.forum-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.forum-card {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    width: 300px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.37);
+    transition: 0.3s;
+}
+
+.forum-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+}
+
+footer {
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+    }
+    .hero-content h2 {
+        font-size: 36px;
+    }
+    .hero-content p {
+        font-size: 18px;
+    }
+    .forum-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
